@@ -1,0 +1,1036 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Navbar</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body>
+    <!-- nav -->
+
+    <nav class="w-full bg-[#FFFFFF7A] border-b border-gray-200 relative z-50">
+      <div
+        class="max-w-7xl mx-auto px-4 md:px-8 py-4 flex items-center justify-between"
+      >
+        <div class="flex items-center gap-2 z-50">
+          <img
+            src="./assets/logo.png"
+            alt="Logo"
+            class="w-full h-full object-contain"
+          />
+        </div>
+
+        <ul
+          class="hidden md:flex items-center gap-10 lg:text-[14px] text-[10px] font-[700] uppercase text-[#172A24] tracking-wide"
+        >
+          <li>
+            <a href="#" class="hover:text-black transition">Home</a>
+          </li>
+
+          <li>
+            <a href="#" class="hover:text-black transition">About</a>
+          </li>
+
+          <li>
+            <a href="#" class="hover:text-black transition">Features</a>
+          </li>
+
+          <li>
+            <a href="#" class="hover:text-black transition">Pricing</a>
+          </li>
+
+          <li>
+            <a href="#" class="hover:text-black transition">Integrations</a>
+          </li>
+
+          <li>
+            <a href="#" class="hover:text-black transition">Resources</a>
+          </li>
+        </ul>
+
+        <button
+          class="hidden md:block bg-[#2B3130] text-white text-base font-medium px-6 py-2 rounded-[10px] hover:bg-black transition"
+        >
+          Sign In
+        </button>
+
+        <button id="menu-btn" class="md:hidden flex flex-col gap-1 z-50">
+          <span class="w-6 h-[2px] bg-[#172A24]"></span>
+          <span class="w-6 h-[2px] bg-[#172A24]"></span>
+          <span class="w-6 h-[2px] bg-[#172A24]"></span>
+        </button>
+      </div>
+
+      <!-- mobile menu -->
+      <div
+        id="mobile-menu"
+        class="hidden md:hidden absolute top-full left-0 z-50 w-full bg-white border-t border-gray-200 shadow-lg"
+      >
+        <ul
+          class="flex flex-col items-center gap-6 py-6 text-[12px] font-[700] uppercase text-[#172A24] tracking-wide"
+        >
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Features</a></li>
+          <li><a href="#">Pricing</a></li>
+          <li><a href="#">Integrations</a></li>
+          <li><a href="#">Resources</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- hero section -->
+
+    <section
+      class="bg-[#f4f5f8] relative min-h-screen flex flex-col items-center justify-center overflow-hidden"
+    >
+      <div
+        class="absolute inset-0 bg-[linear-gradient(to_right,#dfe3ea_1px,transparent_1px),linear-gradient(to_bottom,#dfe3ea_1px,transparent_1px)] bg-[size:64px_64px] opacity-60"
+      ></div>
+
+      <div class="relative z-10 text-center px-4 sm:px-6 py-20 sm:py-28">
+        <h1
+          class="text-[42px] leading-[46px] sm:text-[56px] sm:leading-[58px] lg:text-[80px] lg:leading-[72px] font-extrabold text-[#33344E] max-w-4xl mx-auto"
+        >
+          <span
+            class="bg-gradient-to-r from-[#503ACA] to-[#8CDCFF] bg-clip-text text-transparent"
+          >
+            FlockDesk
+          </span>
+
+          speeds up support and boosts
+
+          <span
+            class="bg-gradient-to-r from-[#503ACA] to-[#8CDCFF] bg-clip-text text-transparent"
+          >
+            retention.
+          </span>
+        </h1>
+
+        <p
+          class="mt-6 text-[#5D6A66] text-[16px] sm:text-[18px] lg:text-[20px] max-w-2xl mx-auto"
+        >
+          Deliver outstanding support and achieve new goals with FlockDesk.
+        </p>
+
+        <div
+          class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4"
+        >
+          <button
+            class="w-full sm:w-auto bg-[#3A3946] text-white px-10 py-4 rounded-[10px] text-[18px] sm:text-[20px] font-semibold hover:bg-black transition"
+          >
+            Get Started
+          </button>
+
+          <button
+            class="w-full sm:w-auto border border-[#4C4C4C] px-10 py-4 rounded-[10px] text-[18px] sm:text-[20px] font-semibold text-[#11201B] bg-white hover:bg-gray-100 transition"
+          >
+            Get a Demo
+          </button>
+        </div>
+      </div>
+    </section>
+    <!-- section 2 -->
+    <section
+      class="relative bg-[#f4f5f8] overflow-hidden pt-16 sm:pt-20 lg:pt-24 pb-20 sm:pb-24 lg:pb-28"
+    >
+      <p
+        class="text-center mb-8 text-[#868686] text-[16px] sm:text-[18px] font-[550] px-4"
+      >
+        Trusted by leading companies worldwide
+      </p>
+
+      <div
+        class="relative z-10 flex items-center justify-center gap-8 sm:gap-12 lg:gap-16 flex-wrap px-6"
+      >
+        <img
+          src="./assets/shopify.png"
+          alt="Shopify"
+          class="h-6 sm:h-7 lg:h-8 opacity-80"
+        />
+
+        <img
+          src="./assets/stripe.png"
+          alt="Stripe"
+          class="h-6 sm:h-7 lg:h-8 opacity-80"
+        />
+
+        <img
+          src="./assets/slack.png"
+          alt="Slack"
+          class="h-6 sm:h-7 lg:h-8 opacity-80"
+        />
+
+        <img
+          src="./assets/zoom.png"
+          alt="Zoom"
+          class="h-6 sm:h-7 lg:h-8 opacity-80"
+        />
+      </div>
+
+      <div class="relative mt-16 sm:mt-20 lg:mt-24 flex justify-center px-4">
+        <div class="relative w-full max-w-[900px]">
+          <img
+            src="./assets/img1.png"
+            alt=""
+            class="hidden sm:block absolute lg:-left-28 md:-left-12 top-20 lg:top-24 w-[160px] md:w-[200px] lg:w-[250px] rounded-2xl shadow-2xl z-10"
+          />
+
+          <img
+            src="./assets/img2.png"
+            alt=""
+            class="relative z-20 w-full rounded-[20px] sm:rounded-[28px] lg:rounded-[32px] shadow-2xl"
+          />
+
+          <img
+            src="./assets/img3.png"
+            alt=""
+            class="hidden sm:block absolute lg:-right-24 md:-right-10 top-10 lg:top-16 w-[180px] md:w-[240px] lg:w-[320px] rounded-2xl shadow-2xl z-30"
+          />
+        </div>
+      </div>
+
+      <div
+        class="max-w-5xl mx-auto text-center mt-16 sm:mt-20 lg:mt-24 px-4 sm:px-6"
+      >
+        <p
+          class="text-[20px] leading-[34px] sm:text-[26px] sm:leading-[42px] lg:text-[32px] lg:leading-[52px] text-[#797979] font-[400]"
+        >
+          We are committed to providing
+
+          <span class="text-[#2A2A2A] font-[500]">
+            exceptional customer support
+          </span>
+
+          every day.
+
+          <span class="text-[#2A2A2A] font-[500]">
+            Our team carefully reviews each ticket
+          </span>
+
+          to ensure your concerns are understood, addressed, and resolved as
+          quickly as possible. You can count on us to
+
+          <span class="text-[#2A2A2A] font-[500]">
+            deliver consistent, reliable assistance
+          </span>
+
+          whenever you need it.
+        </p>
+      </div>
+    </section>
+    <!-- section 3 -->
+    <section class="py-12 sm:py-16 px-4 sm:px-6">
+      <div class="max-w-6xl mx-auto bg-white overflow-hidden">
+        <div
+          class="flex items-center justify-start sm:justify-center gap-6 sm:gap-10 lg:gap-14 pt-6 sm:pt-8 overflow-x-auto whitespace-nowrap scrollbar-hide"
+        >
+          <button
+            class="tab-btn relative pb-5 text-[15px] sm:text-[16px] lg:text-[18px] font-semibold text-[#080F0D] shrink-0 active"
+            data-tab="ticket-list"
+          >
+            Ticket list
+
+            <span
+              class="tab-line absolute left-1/2 -translate-x-1/2 bottom-0 w-[105px] h-[2px] bg-[#5b7cff] rounded-full"
+            ></span>
+          </button>
+
+          <button
+            class="tab-btn pb-5 text-[15px] sm:text-[16px] lg:text-[18px] font-semibold text-[#080F0D] shrink-0"
+            data-tab="ticket-view"
+          >
+            Ticket view
+          </button>
+
+          <button
+            class="tab-btn pb-5 text-[15px] sm:text-[16px] lg:text-[18px] font-semibold text-[#080F0D] hover:text-black transition shrink-0"
+            data-tab="automations"
+          >
+            Automations
+          </button>
+
+          <button
+            class="tab-btn pb-5 text-[15px] sm:text-[16px] lg:text-[18px] font-semibold text-[#080F0D] hover:text-black transition shrink-0"
+            data-tab="settings"
+          >
+            Settings
+          </button>
+        </div>
+
+        <div
+          class="flex flex-col lg:flex-row items-center gap-10 lg:gap-16 px-4 sm:px-8 lg:px-16 py-10 sm:py-14 border border-[#DEE9FF] rounded-[20px] lg:rounded-[28px]"
+        >
+          <div class="relative w-full lg:w-[56%]">
+            <img
+              id="tab-image"
+              src="./assets/ticket-list.png"
+              alt="Ticket list"
+              class="w-full h-full object-cover"
+            />
+          </div>
+
+          <div class="w-full lg:w-[44%] text-center lg:text-left">
+            <h2
+              id="tab-title"
+              class="text-[32px] leading-[1.1] sm:text-[40px] lg:text-[48px] tracking-[-1px] lg:tracking-[-1.8px] font-semibold text-[#11201B] mb-5 sm:mb-7"
+            >
+              Monitor and Respond to
+              <br />
+              All Incoming Tickets
+            </h2>
+
+            <p
+              id="tab-description"
+              class="text-[16px] sm:text-[17px] lg:text-[18px] leading-7 sm:leading-8 text-[#616161] max-w-[470px] mx-auto lg:mx-0"
+            >
+              View, organize, and manage all your customer support tickets from
+              a single, unified dashboard. Track new issues, follow up on
+              pending requests, and close resolved cases with ease.
+            </p>
+
+            <div
+              class="flex items-center justify-center lg:justify-start gap-5 mt-10 sm:mt-14"
+            >
+              <button
+                class="w-12 h-12 sm:w-14 sm:h-14 rounded-full border border-[#e8e8ee] flex items-center justify-center text-[#a0a0aa] hover:bg-gray-50 transition"
+              >
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M15 18l-6-6 6-6" />
+                </svg>
+              </button>
+
+              <button
+                class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-[#f4f7ff] border border-[#e8edff] flex items-center justify-center text-[#5b7cff] shadow-sm"
+              >
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M9 18l6-6-6-6" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- section 4 -->
+    <section class="py-20 sm:py-24 lg:py-32 px-4 sm:px-6">
+      <div class="max-w-3xl mx-auto text-center">
+        <p
+          class="text-[16px] sm:text-[18px] lg:text-[20px] font-[500] tracking-wide text-[#6C86E3] mb-4 sm:mb-5"
+        >
+          Integrates with apps you use daily
+        </p>
+
+        <h2
+          class="text-[36px] leading-[1.15] sm:text-[48px] lg:text-[64px] lg:leading-[1.08] tracking-[-1px] lg:tracking-[-2px] font-[500] text-[#11201B] max-w-[760px] mx-auto"
+        >
+          The perfect hub for all your
+          <br class="hidden sm:block" />
+          essential business apps.
+        </h2>
+
+        <p
+          class="mt-5 sm:mt-6 text-[16px] sm:text-[17px] lg:text-[18px] leading-7 text-[#616161] max-w-[540px] mx-auto"
+        >
+          Discover our multi-channel toolset with 130+ ticketing features and
+          200+ integrations with the tools you love.
+        </p>
+
+        <div class="mt-8 sm:mt-10">
+          <button
+            class="w-full sm:w-auto px-8 h-12 rounded-[10px] bg-[#3A3946] text-white text-[18px] sm:text-[20px] font-medium shadow-sm hover:bg-[#242532] transition-all duration-200"
+          >
+            Get Started
+          </button>
+        </div>
+      </div>
+    </section>
+    <!-- section 5 -->
+    <section class="w-full bg-white py-10 px-4 sm:px-6 md:px-10">
+      <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div
+          class="bg-[#E9F5FF] rounded-[32px] p-6 sm:p-8 min-h-[220px] flex flex-col justify-center"
+        >
+          <div class="max-w-[220px]">
+            <h3
+              class="text-[28px] sm:text-[32px] lg:text-[36px] leading-[1.05] font-semibold text-[#11201B]"
+            >
+              Manage all<br />
+              your customer<br />
+              messages
+            </h3>
+
+            <p class="mt-5 text-[15px] sm:text-[16px] leading-5 text-[#828282]">
+              Keep customers informed with powerful messaging and real-time
+              ticket updates. Deliver the high-quality support they expect.
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="bg-[#F1F0FF] rounded-2xl p-6 sm:p-8 min-h-[220px] flex flex-col items-center justify-center text-center"
+        >
+          <div class="max-w-[320px]">
+            <h3
+              class="text-[28px] sm:text-[32px] lg:text-[36px] leading-[1.1] font-semibold text-[#11201B]"
+            >
+              Collaborate with<br />
+              your team
+            </h3>
+
+            <p class="mt-5 text-[15px] sm:text-[16px] leading-5 text-[#828282]">
+              Work seamlessly with your team to resolve issues faster, while
+              keeping customers updated every step of the way.
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="bg-[#F1F0FF] rounded-2xl p-6 sm:p-8 min-h-[220px] flex items-start"
+        >
+          <div
+            class="grid grid-cols-1 sm:grid-cols-[1fr_1.2fr] gap-4 sm:gap-6 w-full max-w-[420px]"
+          >
+            <h3
+              class="text-[28px] sm:text-[30px] lg:text-[34px] leading-[1.08] font-semibold text-[#1F2937]"
+            >
+              Automate your<br />
+              Ticket response
+            </h3>
+
+            <p
+              class="mt-2 sm:mt-5 text-[15px] sm:text-[16px] leading-5 text-[#828282]"
+            >
+              Effortlessly decrease support volumes and boost customer
+              satisfaction with automation.
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="relative bg-[#E9F5FF] rounded-2xl p-6 sm:p-8 min-h-[220px] flex items-start overflow-hidden"
+        >
+          <div class="max-w-[260px] relative z-10">
+            <h3
+              class="text-[28px] sm:text-[30px] lg:text-[34px] leading-[1.08] font-semibold text-[#1F2937]"
+            >
+              Clean and user<br />
+              friendly Ticket<br />
+              Compose
+            </h3>
+            <p class="mt-4 text-[12px] leading-5 text-[#94A3B8]">
+              Create and send detailed responses directly from your helpdesk,
+              with rich text formatting, attachments, and canned replies.
+            </p>
+          </div>
+
+          <div
+            class="absolute bottom-4 right-4 sm:bottom-6 sm:right-6 grid grid-cols-5 gap-1"
+          >
+            <span class="w-1 h-1 rounded-full bg-[#9CB6EE]"></span>
+            <span class="w-1 h-1 rounded-full bg-[#9CB6EE]"></span>
+            <span class="w-1 h-1 rounded-full bg-[#9CB6EE]"></span>
+            <span class="w-1 h-1 rounded-full bg-[#9CB6EE]"></span>
+            <span class="w-1 h-1 rounded-full bg-[#9CB6EE]"></span>
+
+            <span class="w-1 h-1 rounded-full bg-[#9CB6EE]"></span>
+            <span class="w-1 h-1 rounded-full bg-[#9CB6EE]"></span>
+            <span class="w-1 h-1 rounded-full bg-[#9CB6EE]"></span>
+            <span class="w-1 h-1 rounded-full bg-[#9CB6EE]"></span>
+            <span class="w-1 h-1 rounded-full bg-[#9CB6EE]"></span>
+
+            <span class="w-1 h-1 rounded-full bg-[#9CB6EE]"></span>
+            <span class="w-1 h-1 rounded-full bg-[#9CB6EE]"></span>
+            <span class="w-1 h-1 rounded-full bg-[#9CB6EE]"></span>
+            <span class="w-1 h-1 rounded-full bg-[#9CB6EE]"></span>
+            <span class="w-1 h-1 rounded-full bg-[#9CB6EE]"></span>
+
+            <span class="w-1 h-1 rounded-full bg-[#9CB6EE]"></span>
+            <span class="w-1 h-1 rounded-full bg-[#9CB6EE]"></span>
+            <span class="w-1 h-1 rounded-full bg-[#9CB6EE]"></span>
+            <span class="w-1 h-1 rounded-full bg-[#9CB6EE]"></span>
+            <span class="w-1 h-1 rounded-full bg-[#9CB6EE]"></span>
+
+            <span class="w-1 h-1 rounded-full bg-[#9CB6EE]"></span>
+            <span class="w-1 h-1 rounded-full bg-[#9CB6EE]"></span>
+            <span class="w-1 h-1 rounded-full bg-[#9CB6EE]"></span>
+            <span class="w-1 h-1 rounded-full bg-[#9CB6EE]"></span>
+            <span class="w-1 h-1 rounded-full bg-[#9CB6EE]"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- section 6 -->
+    <section class="w-full py-14 sm:py-16 lg:py-20 px-4 sm:px-6">
+      <div class="max-w-5xl mx-auto">
+        <div class="text-center mb-8 sm:mb-10">
+          <p
+            class="text-[16px] sm:text-[18px] lg:text-[20px] text-[#6C86E3] font-medium mb-3"
+          >
+            Frequently Asked Questions
+          </p>
+
+          <h2
+            class="text-[34px] leading-[1.1] sm:text-[48px] lg:text-[60px] md:text-5xl font-semibold text-[#11201B] tracking-tight px-2"
+          >
+            Need Help? Start with our FAQ
+          </h2>
+        </div>
+
+        <div class="space-y-3">
+          <div
+            class="faq-item bg-white rounded-xl px-4 sm:px-5 py-4 sm:py-5 cursor-pointer"
+            style="box-shadow: 0px 4px 100px 0px rgba(0, 0, 0, 0.08)"
+          >
+            <div class="flex items-center justify-between gap-4">
+              <span
+                class="text-[16px] sm:text-[18px] lg:text-[20px] font-medium text-[#11201B]"
+              >
+                What is a FlockDesk?
+              </span>
+
+              <svg
+                class="faq-icon w-4 h-4 text-[#B0B7C3] shrink-0 transition-transform duration-300"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M19 9l-7 7-7-7"
+                />
+              </svg>
+            </div>
+
+            <div class="faq-content hidden">
+              <p
+                class="mt-4 text-[14px] sm:text-[15px] lg:text-[16px] leading-6 text-[#7C8D88]"
+              >
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Possimus laboriosam doloremque autem similique rem fuga, maxime
+                dignissimos ipsum illum voluptatum.
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="faq-item bg-white rounded-xl px-4 sm:px-5 py-4 sm:py-5 cursor-pointer"
+            style="box-shadow: 0px 4px 100px 0px rgba(0, 0, 0, 0.08)"
+          >
+            <div class="flex items-center justify-between gap-4">
+              <span
+                class="text-[16px] sm:text-[18px] lg:text-[20px] font-medium text-[#11201B]"
+              >
+                How does a FlockDesk work?
+              </span>
+
+              <svg
+                class="faq-icon w-4 h-4 text-[#B0B7C3] shrink-0 transition-transform duration-300"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M19 9l-7 7-7-7"
+                />
+              </svg>
+            </div>
+
+            <div class="faq-content hidden">
+              <p
+                class="mt-4 text-[14px] sm:text-[15px] lg:text-[16px] leading-6 text-[#7C8D88]"
+              >
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Vitae
+                veniam atque distinctio nemo saepe ducimus quidem dolores
+                exercitationem doloremque necessitatibus.
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="faq-item bg-white rounded-xl px-4 sm:px-5 py-4 sm:py-5 cursor-pointer"
+            style="box-shadow: 0px 4px 100px 0px rgba(0, 0, 0, 0.08)"
+          >
+            <div class="flex items-center justify-between gap-4">
+              <span
+                class="text-[16px] sm:text-[18px] lg:text-[20px] font-medium text-[#11201B]"
+              >
+                Does FlockDesk provide 24/7 support?
+              </span>
+
+              <svg
+                class="faq-icon w-4 h-4 text-[#B0B7C3] shrink-0 transition-transform duration-300"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M19 9l-7 7-7-7"
+                />
+              </svg>
+            </div>
+
+            <div class="faq-content hidden">
+              <p
+                class="mt-4 text-[14px] sm:text-[15px] lg:text-[16px] leading-6 text-[#7C8D88]"
+              >
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo
+                voluptates omnis molestiae, dolorum nobis numquam minima
+                corporis fugit perferendis quisquam.
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="faq-item bg-white rounded-xl px-4 sm:px-5 py-4 sm:py-5 cursor-pointer"
+            style="box-shadow: 0px 4px 100px 0px rgba(0, 0, 0, 0.08)"
+          >
+            <div class="flex items-center justify-between gap-4">
+              <span
+                class="text-[16px] sm:text-[18px] lg:text-[20px] font-medium text-[#11201B]"
+              >
+                How does FlockDesk handle tickets?
+              </span>
+
+              <svg
+                class="faq-icon w-4 h-4 text-[#B0B7C3] shrink-0 transition-transform duration-300"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M19 9l-7 7-7-7"
+                />
+              </svg>
+            </div>
+
+            <div class="faq-content hidden">
+              <p
+                class="mt-4 text-[14px] sm:text-[15px] lg:text-[16px] leading-6 text-[#7C8D88]"
+              >
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Accusamus quidem sapiente aperiam perspiciatis commodi aliquid
+                enim veritatis tempore itaque incidunt.
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="faq-item bg-white rounded-xl px-4 sm:px-5 py-4 sm:py-5 cursor-pointer"
+            style="box-shadow: 0px 4px 100px 0px rgba(0, 0, 0, 0.08)"
+          >
+            <div class="flex items-center justify-between gap-4">
+              <span
+                class="text-[16px] sm:text-[18px] lg:text-[20px] font-medium text-[#11201B]"
+              >
+                Is FlockDesk software safe?
+              </span>
+
+              <svg
+                class="faq-icon w-4 h-4 text-[#B0B7C3] shrink-0 transition-transform duration-300"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M19 9l-7 7-7-7"
+                />
+              </svg>
+            </div>
+
+            <div class="faq-content hidden">
+              <p
+                class="mt-4 text-[14px] sm:text-[15px] lg:text-[16px] leading-6 text-[#7C8D88]"
+              >
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugiat
+                necessitatibus harum ipsam, quaerat magni molestiae eos quasi
+                explicabo amet consectetur.
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="faq-item bg-white rounded-xl px-4 sm:px-5 py-4 sm:py-5 cursor-pointer"
+            style="box-shadow: 0px 4px 100px 0px rgba(0, 0, 0, 0.08)"
+          >
+            <div class="flex items-center justify-between gap-4">
+              <span
+                class="text-[16px] sm:text-[18px] lg:text-[20px] font-medium text-[#11201B]"
+              >
+                What's the price of FlockDesk?
+              </span>
+
+              <svg
+                class="faq-icon w-4 h-4 text-[#B0B7C3] shrink-0 transition-transform duration-300"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M19 9l-7 7-7-7"
+                />
+              </svg>
+            </div>
+
+            <div class="faq-content hidden">
+              <p
+                class="mt-4 text-[14px] sm:text-[15px] lg:text-[16px] leading-6 text-[#7C8D88]"
+              >
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Reiciendis quae harum cupiditate amet itaque distinctio
+                dignissimos molestiae nemo facere deserunt.
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="faq-item bg-white rounded-xl px-4 sm:px-5 py-4 sm:py-5 cursor-pointer"
+            style="box-shadow: 0px 4px 100px 0px rgba(0, 0, 0, 0.08)"
+          >
+            <div class="flex items-center justify-between gap-4">
+              <span
+                class="text-[16px] sm:text-[18px] lg:text-[20px] font-medium text-[#11201B]"
+              >
+                Does FlockDesk software have any integrations?
+              </span>
+
+              <svg
+                class="faq-icon w-4 h-4 text-[#B0B7C3] shrink-0 transition-transform duration-300"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M19 9l-7 7-7-7"
+                />
+              </svg>
+            </div>
+
+            <div class="faq-content hidden">
+              <p
+                class="mt-4 text-[14px] sm:text-[15px] lg:text-[16px] leading-6 text-[#7C8D88]"
+              >
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Nostrum
+                adipisci asperiores distinctio molestiae atque minima
+                consequatur illum reprehenderit eveniet inventore.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- section 7 -->
+    <section
+      class="w-full bg-[#E9F5FF] py-12 px-4 sm:px-6 md:px-12 overflow-hidden"
+    >
+      <div
+        class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 items-center gap-12 lg:gap-10"
+      >
+        <div class="max-w-xl text-center lg:text-left">
+          <h2
+            class="text-[34px] leading-[1.1] sm:text-[48px] md:text-[60px] md:leading-[1.05] font-semibold tracking-[-0.03em] text-[#000]"
+          >
+            Ready to Transform Your<br class="hidden sm:block" />
+            Customer Support?
+          </h2>
+
+          <p
+            class="mt-4 text-[15px] sm:text-[16px] md:text-[18px] leading-6 text-[#72768E] max-w-[520px] mx-auto lg:mx-0"
+          >
+            Join over 50,000 companies using HelpDesk to deliver exceptional
+            customer experiences. Start your free trial today and see the
+            difference in minutes.
+          </p>
+
+          <div class="mt-8 w-full max-w-[560px] mx-auto lg:mx-0">
+            <form
+              id="signup-form"
+              class="flex flex-col sm:gap-0 gap-4 sm:flex-row w-full rounded-md overflow-hidden shadow-sm"
+            >
+              <div class="w-full">
+                <input
+                  id="email"
+                  type="email"
+                  placeholder="Enter work email"
+                  class="w-full flex-1 h-14 px-5 py-2 bg-white text-[14px] text-[#111827] placeholder:text-[#A7A7A7] outline-none border border-transparent focus:border-[#080F0D]"
+                />
+
+                <p
+                  id="email-error"
+                  class="hidden mt-2 text-[13px] text-red-500"
+                >
+                  Please enter a valid email address.
+                </p>
+              </div>
+
+              <button
+                type="submit"
+                class="h-14 px-8 bg-[#080F0D] text-white text-[14px] font-medium whitespace-nowrap"
+              >
+                Sign Up
+              </button>
+            </form>
+          </div>
+
+          <div
+            class="mt-5 flex flex-wrap justify-center lg:justify-start items-center gap-x-4 gap-y-2 text-[13px] sm:text-[14px] text-[#879AC3]"
+          >
+            <span>Free 14-day trial</span>
+            <span>No credit card required</span>
+            <span>Advanced ticketing made easy</span>
+          </div>
+        </div>
+
+        <div class="relative flex justify-center lg:justify-end">
+          <div class="relative w-full max-w-[560px]">
+            <img
+              src="./assets/ready-to.png"
+              alt="Dashboard Preview"
+              class="w-full h-auto object-contain"
+            />
+
+            <div
+              class="absolute top-4 left-4 sm:top-6 sm:left-8 bg-white/95 backdrop-blur rounded-2xl shadow-[0_20px_60px_rgba(0,0,0,0.12)] p-3 sm:p-4"
+            >
+              <div
+                class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-gradient-to-br from-[#7C8BFF] to-[#4F46E5] flex items-center justify-center text-white text-2xl sm:text-3xl font-bold"
+              >
+                F
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- footer -->
+    <footer class="w-full bg-white px-4 sm:px-8 md:px-12 lg:px-16 py-12">
+      <div class="max-w-7xl mx-auto">
+        <div
+          class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 lg:grid-cols-8 gap-10 lg:gap-10"
+        >
+          <div class="sm:col-span-2 md:col-span-2">
+            <div class="flex items-center gap-2">
+              <img src="./assets/logo.png" alt="FlockDesk Logo" />
+            </div>
+
+            <p
+              class="mt-5 text-[16px] sm:text-[18px] lg:text-[20px] leading-6 text-[#464646] max-w-[320px]"
+            >
+              The complete SaaS solution for task management and team
+              productivity.
+            </p>
+
+            <p class="mt-8 sm:mt-10 text-[14px] sm:text-[15px] text-[#464646]">
+              © 2025 FlockDesk. All rights reserved.
+            </p>
+          </div>
+
+          <div>
+            <h4 class="text-[18px] font-[700] text-[#282828] mb-4">Product</h4>
+
+            <ul class="space-y-3 text-[15px] text-[#797979]">
+              <li>
+                <a href="#" class="hover:text-[#111827] transition">Features</a>
+              </li>
+
+              <li>
+                <a href="#" class="hover:text-[#111827] transition">Pricing</a>
+              </li>
+
+              <li>
+                <a href="#" class="hover:text-[#111827] transition"
+                  >Mobile App</a
+                >
+              </li>
+
+              <li>
+                <a href="#" class="hover:text-[#111827] transition"
+                  >Integrations</a
+                >
+              </li>
+
+              <li>
+                <a href="#" class="hover:text-[#111827] transition">API</a>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="text-[18px] font-[700] text-[#282828] mb-4">Company</h4>
+
+            <ul class="space-y-3 text-[15px] text-[#797979]">
+              <li>
+                <a href="#" class="hover:text-[#111827] transition">About</a>
+              </li>
+
+              <li>
+                <a href="#" class="hover:text-[#111827] transition">Blog</a>
+              </li>
+
+              <li>
+                <a href="#" class="hover:text-[#111827] transition">Careers</a>
+              </li>
+
+              <li>
+                <a href="#" class="hover:text-[#111827] transition">Contact</a>
+              </li>
+
+              <li>
+                <a href="#" class="hover:text-[#111827] transition">Press</a>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="text-[18px] font-[700] text-[#282828] mb-4">Support</h4>
+
+            <ul class="space-y-3 text-[15px] text-[#797979]">
+              <li>
+                <a href="#" class="hover:text-[#111827] transition"
+                  >Help Center</a
+                >
+              </li>
+
+              <li>
+                <a href="#" class="hover:text-[#111827] transition"
+                  >Documentation</a
+                >
+              </li>
+
+              <li>
+                <a href="#" class="hover:text-[#111827] transition"
+                  >Community</a
+                >
+              </li>
+
+              <li>
+                <a href="#" class="hover:text-[#111827] transition">Status</a>
+              </li>
+
+              <li>
+                <a href="#" class="hover:text-[#111827] transition"
+                  >Contact Support</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="text-[18px] font-[700] text-[#282828] mb-4">Legal</h4>
+
+            <ul class="space-y-3 text-[15px] text-[#797979]">
+              <li>
+                <a href="#" class="hover:text-[#111827] transition"
+                  >Privacy Policy</a
+                >
+              </li>
+
+              <li>
+                <a href="#" class="hover:text-[#111827] transition"
+                  >Terms of Service</a
+                >
+              </li>
+
+              <li>
+                <a href="#" class="hover:text-[#111827] transition"
+                  >Cookie Policy</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="text-[18px] font-[700] text-[#282828] mb-4">
+              Start your free trial today
+            </h4>
+
+            <div class="space-y-3">
+              <a
+                href="#"
+                class="flex items-center justify-center h-10 rounded-[10px] bg-[#292D32] text-white text-[13px] font-medium"
+              >
+                Start Free Trial
+              </a>
+
+              <a
+                href="#"
+                class="flex items-center justify-center h-10 rounded-[10px] bg-[#7399E9] text-white text-[13px] font-medium"
+              >
+                Live Chat
+              </a>
+            </div>
+          </div>
+
+          <div>
+            <h4 class="text-[18px] font-[700] text-[#282828] mb-4">
+              Connect with
+            </h4>
+
+            <ul class="space-y-3 text-[15px] text-[#797979]">
+              <li>
+                <a href="#" class="hover:text-[#111827] transition">Facebook</a>
+              </li>
+
+              <li>
+                <a href="#" class="hover:text-[#111827] transition">X</a>
+              </li>
+
+              <li>
+                <a href="#" class="hover:text-[#111827] transition">LinkedIn</a>
+              </li>
+
+              <li>
+                <a href="#" class="hover:text-[#111827] transition"
+                  >Instagram</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="./script.js" defer></script>
+  </body>
+</html>
